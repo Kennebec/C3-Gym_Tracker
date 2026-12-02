@@ -1,0 +1,2 @@
+C3 Gym Tracker
+Upload index.html, manifest.webmanifest, sw.js and both PNG icons together to the same HTTPS static hosting directory. Open the hosted page online. On iPhone Safari use Share > Add to Home Screen (enable Open as Web App if offered). On Android Chrome use menu > Install app or Add to Home screen. Open the installed app online once, then test in airplane mode. Data is stored locally and can be lost if website/app data is cleared. No server account or sync.
